@@ -1,5 +1,6 @@
-import { serveFile } from "jsr:@std/http/file-server";
-
-Deno.serve((req: Request) => {
-    return serveFile(req, "./index.html");
+// 直接写 JS/TS，不需要 GitHub
+Deno.serve((req) => {
+  return new Response("Hello from my own code! 🚀", {
+    headers: { "Content-Type": "text/plain; charset=utf-8" },
+  });
 });
